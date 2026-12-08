@@ -86,10 +86,10 @@ export LANG=en_US.UTF-8
 unsetopt share_history
 if [ "$USERNAME" = 'pengqi' ]; then
     # some Stanford machine
-    source ~/.bashrc.user
+    [ -f ~/.bashrc.user ] && source ~/.bashrc.user
 else
     # local mac
-    source ~/.bash_profile
+    [ -f ~/.bash_profile ] && source ~/.bash_profile
 fi
 
 unsetopt correct_all
